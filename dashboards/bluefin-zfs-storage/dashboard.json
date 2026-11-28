@@ -1,0 +1,114 @@
+{
+  "format": "kc-dashboard-v1",
+  "name": "Bluefin ZFS Storage & Disks",
+  "description": "Fleet-wide OpenZFS pool topology, physical disk & SMART health, ARC/IOPS analytics, datasets, snapshots, replication, and CSI PVC mapping for Bluefin Server.",
+  "exported_at": "2026-11-28T00:00:00Z",
+  "layout": {
+    "columns": 12
+  },
+  "cards": [
+    {
+      "card_type": "zfs_fleet_stats",
+      "config": {
+        "scope": "fleet",
+        "capacityWarnPct": 80,
+        "capacityCritPct": 90,
+        "tempWarnC": 45,
+        "tempCritC": 55
+      },
+      "position": { "x": 0, "y": 0, "w": 12, "h": 2 }
+    },
+    {
+      "card_type": "zfs_pool_topology",
+      "config": {
+        "scope": "fleet",
+        "drilldownDashboard": "bluefin-zfs-pools",
+        "showCliPreview": true,
+        "gitopsAware": true,
+        "expandVdevs": true
+      },
+      "position": { "x": 0, "y": 2, "w": 6, "h": 5 }
+    },
+    {
+      "card_type": "zfs_disk_enclosure_map",
+      "config": {
+        "scope": "fleet",
+        "drilldownDashboard": "bluefin-zfs-disks",
+        "tempWarnC": 45,
+        "tempCritC": 55,
+        "enableLocateLed": true,
+        "detectSmr": true
+      },
+      "position": { "x": 6, "y": 2, "w": 6, "h": 5 }
+    },
+    {
+      "card_type": "zfs_arc_performance",
+      "config": {
+        "scope": "fleet",
+        "drilldownDashboard": "bluefin-zfs-analytics",
+        "window": "1h",
+        "showL2arc": true,
+        "showMfuMruSplit": true
+      },
+      "position": { "x": 0, "y": 7, "w": 6, "h": 4 }
+    },
+    {
+      "card_type": "zfs_io_latency",
+      "config": {
+        "scope": "fleet",
+        "drilldownDashboard": "bluefin-zfs-analytics",
+        "showLatencyHeatmap": true,
+        "includeVdevs": true
+      },
+      "position": { "x": 6, "y": 7, "w": 6, "h": 4 }
+    },
+    {
+      "card_type": "zfs_dataset_tree",
+      "config": {
+        "scope": "fleet",
+        "drilldownDashboard": "bluefin-zfs-datasets",
+        "showEncryptionBadge": true,
+        "showSnapshotsSize": true,
+        "gitopsAware": true
+      },
+      "position": { "x": 0, "y": 11, "w": 6, "h": 4 }
+    },
+    {
+      "card_type": "zfs_protection_status",
+      "config": {
+        "scope": "fleet",
+        "drilldownDashboard": "bluefin-zfs-protection",
+        "showScrubs": true,
+        "showResilvers": true,
+        "showReplicationLag": true
+      },
+      "position": { "x": 6, "y": 11, "w": 6, "h": 4 }
+    },
+    {
+      "card_type": "zfs_k8s_pvc_mapping",
+      "config": {
+        "scope": "fleet",
+        "csiDriver": "auto",
+        "supportedDrivers": [
+          "zfs.csi.openebs.io",
+          "org.democratic-csi.zfs-local-dataset",
+          "org.democratic-csi.zfs-local-zvol",
+          "host-zfs"
+        ],
+        "showOvercommitRatio": true
+      },
+      "position": { "x": 0, "y": 15, "w": 6, "h": 4 }
+    },
+    {
+      "card_type": "zfs_events_alerts",
+      "config": {
+        "scope": "fleet",
+        "includeZed": true,
+        "includeSmart": true,
+        "includeOperatorEvents": true,
+        "enableAiDiagnose": true
+      },
+      "position": { "x": 6, "y": 15, "w": 6, "h": 4 }
+    }
+  ]
+}

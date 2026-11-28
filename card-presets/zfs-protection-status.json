@@ -1,0 +1,12 @@
+{
+  "format": "kc-card-preset-v1",
+  "card_type": "zfs_protection_status",
+  "title": "ZFS Scrub, Resilver & RPO Status",
+  "config": {
+    "scope": "fleet",
+    "showScrubs": true,
+    "showResilvers": true,
+    "showReplicationLag": true,
+    "showRpoBreaches": true
+  }
+}

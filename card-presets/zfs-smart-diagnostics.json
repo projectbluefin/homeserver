@@ -1,0 +1,19 @@
+{
+  "format": "kc-card-preset-v1",
+  "card_type": "zfs_smart_diagnostics",
+  "title": "S.M.A.R.T. & NVMe Diagnostics",
+  "config": {
+    "scope": "node",
+    "scheduleSelfTests": true,
+    "avoidScrubOverlap": true,
+    "predictiveFailureAlerts": true,
+    "trackedAttributes": [
+      5,
+      187,
+      188,
+      197,
+      198,
+      199
+    ]
+  }
+}

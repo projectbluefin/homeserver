@@ -1,0 +1,12 @@
+{
+  "format": "kc-card-preset-v1",
+  "card_type": "zfs_pool_topology",
+  "title": "ZFS Pool & VDEV Topology",
+  "config": {
+    "scope": "fleet",
+    "showCliPreview": true,
+    "gitopsAware": true,
+    "expandVdevs": true,
+    "showErrorCounters": true
+  }
+}

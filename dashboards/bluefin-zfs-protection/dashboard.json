@@ -1,0 +1,60 @@
+{
+  "format": "kc-dashboard-v1",
+  "name": "Bluefin ZFS Snapshots & Replication",
+  "description": "Declarative CRD-driven snapshot retention policies, CSI quiescing hooks, Time-Machine snapshot file browser and diff, safe rollback, and cross-cluster raw-encrypted replication pipelines.",
+  "exported_at": "2026-11-28T00:00:00Z",
+  "layout": {
+    "columns": 12
+  },
+  "cards": [
+    {
+      "card_type": "zfs_protection_status",
+      "config": {
+        "scope": "node",
+        "showScrubs": true,
+        "showResilvers": true,
+        "showReplicationLag": true,
+        "showRpoBreaches": true
+      },
+      "position": { "x": 0, "y": 0, "w": 12, "h": 3 }
+    },
+    {
+      "card_type": "zfs_snapshot_policies",
+      "config": {
+        "scope": "node",
+        "crdGroup": "storage.bluefin.io/v1alpha1",
+        "csiQuiescingHooks": true,
+        "enableBookmarks": true,
+        "gitopsAware": true,
+        "showCliPreview": true
+      },
+      "position": { "x": 0, "y": 3, "w": 6, "h": 5 }
+    },
+    {
+      "card_type": "zfs_snapshot_explorer",
+      "config": {
+        "scope": "node",
+        "enableFileBrowser": true,
+        "enableSnapshotDiff": true,
+        "enableCloneAndPromote": true,
+        "enableHolds": true,
+        "previewDestroyedSnapshotsOnRollback": true
+      },
+      "position": { "x": 6, "y": 3, "w": 6, "h": 5 }
+    },
+    {
+      "card_type": "zfs_replication_pipelines",
+      "config": {
+        "scope": "fleet",
+        "crossClusterTargets": true,
+        "supportsRawEncrypted": true,
+        "supportsResumableTokens": true,
+        "supportsCompressedSend": true,
+        "bandwidthThrottling": true,
+        "gitopsAware": true,
+        "showCliPreview": true
+      },
+      "position": { "x": 0, "y": 8, "w": 12, "h": 5 }
+    }
+  ]
+}

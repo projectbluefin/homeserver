@@ -1,0 +1,12 @@
+{
+  "format": "kc-card-preset-v1",
+  "card_type": "zfs_fleet_stats",
+  "title": "ZFS Fleet Stats",
+  "config": {
+    "scope": "fleet",
+    "capacityWarnPct": 80,
+    "capacityCritPct": 90,
+    "tempWarnC": 45,
+    "tempCritC": 55
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "format": "kc-card-preset-v1",
+  "card_type": "zfs_snapshot_explorer",
+  "title": "ZFS Time-Machine Snapshot Explorer & Diff",
+  "config": {
+    "scope": "node",
+    "enableFileBrowser": true,
+    "enableSnapshotDiff": true,
+    "enableCloneAndPromote": true,
+    "enableHolds": true
+  }
+}

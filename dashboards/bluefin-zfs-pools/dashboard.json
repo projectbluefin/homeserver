@@ -1,0 +1,74 @@
+{
+  "format": "kc-dashboard-v1",
+  "name": "Bluefin ZFS Pools & VDEVs",
+  "description": "Node-scoped ZFS pool topology, guided and expert vdev creation wizard with CLI preview, OpenZFS 2.3 RAIDZ expansion, Fast Dedup, scrubs, resilvers, and pool checkpoints.",
+  "exported_at": "2026-11-28T00:00:00Z",
+  "layout": {
+    "columns": 12
+  },
+  "cards": [
+    {
+      "card_type": "zfs_pool_topology",
+      "config": {
+        "scope": "node",
+        "showCliPreview": true,
+        "gitopsAware": true,
+        "expandVdevs": true,
+        "showErrorCounters": true,
+        "allowDeviceActions": true
+      },
+      "position": { "x": 0, "y": 0, "w": 12, "h": 5 }
+    },
+    {
+      "card_type": "zfs_pool_wizard",
+      "config": {
+        "scope": "node",
+        "modes": ["guided", "expert"],
+        "defaultMode": "guided",
+        "showCliPreview": true,
+        "gitopsAware": true,
+        "guardrails": {
+          "blockMixedRedundancy": true,
+          "warnSmrDrives": true,
+          "warnUsbDrives": true,
+          "requireMirroredSpecialVdev": true,
+          "defaultAshift": 12
+        }
+      },
+      "position": { "x": 0, "y": 5, "w": 12, "h": 5 }
+    },
+    {
+      "card_type": "zfs_raidz_expansion",
+      "config": {
+        "scope": "node",
+        "showReflowTelemetry": true,
+        "enableFastDedupControls": true,
+        "showCliPreview": true,
+        "gitopsAware": true
+      },
+      "position": { "x": 0, "y": 10, "w": 6, "h": 4 }
+    },
+    {
+      "card_type": "zfs_scrub_resilver_manager",
+      "config": {
+        "scope": "node",
+        "enableTrimSchedule": true,
+        "allowPauseResume": true,
+        "allowPriorityThrottle": true,
+        "gitopsAware": true
+      },
+      "position": { "x": 6, "y": 10, "w": 6, "h": 4 }
+    },
+    {
+      "card_type": "zfs_pool_checkpoints",
+      "config": {
+        "scope": "node",
+        "showFeatureFlagsDiff": true,
+        "allowImportExport": true,
+        "requireTypedConfirmOnUpgrade": true,
+        "showCliPreview": true
+      },
+      "position": { "x": 0, "y": 14, "w": 12, "h": 3 }
+    }
+  ]
+}

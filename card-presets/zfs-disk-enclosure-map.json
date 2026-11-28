@@ -1,0 +1,13 @@
+{
+  "format": "kc-card-preset-v1",
+  "card_type": "zfs_disk_enclosure_map",
+  "title": "ZFS Disk Enclosure Bay Map",
+  "config": {
+    "scope": "node",
+    "enableLocateLed": true,
+    "showTempHeatmap": true,
+    "tempWarnC": 45,
+    "tempCritC": 55,
+    "detectSmr": true
+  }
+}

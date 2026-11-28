@@ -1,0 +1,12 @@
+{
+  "format": "kc-card-preset-v1",
+  "card_type": "zfs_arc_performance",
+  "title": "ZFS ARC & L2ARC Performance",
+  "config": {
+    "scope": "node",
+    "window": "1h",
+    "showL2arc": true,
+    "showMfuMruSplit": true,
+    "showGhostHits": true
+  }
+}

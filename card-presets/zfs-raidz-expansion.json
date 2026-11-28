@@ -1,0 +1,12 @@
+{
+  "format": "kc-card-preset-v1",
+  "card_type": "zfs_raidz_expansion",
+  "title": "OpenZFS 2.3 RAIDZ Expansion & Fast Dedup",
+  "config": {
+    "scope": "node",
+    "showReflowTelemetry": true,
+    "enableFastDedupControls": true,
+    "showCliPreview": true,
+    "gitopsAware": true
+  }
+}

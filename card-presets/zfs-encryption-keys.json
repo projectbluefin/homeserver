@@ -1,0 +1,18 @@
+{
+  "format": "kc-card-preset-v1",
+  "card_type": "zfs_encryption_keys",
+  "title": "ZFS Native Encryption & Key Providers",
+  "config": {
+    "scope": "node",
+    "keyProviders": [
+      "tpm2",
+      "tang-clevis",
+      "kubernetes-secret",
+      "hashicorp-vault",
+      "passphrase",
+      "raw-keyfile"
+    ],
+    "allowKeyRotation": true,
+    "showEncryptionRoots": true
+  }
+}

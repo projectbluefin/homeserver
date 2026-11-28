@@ -1,0 +1,12 @@
+{
+  "format": "kc-card-preset-v1",
+  "card_type": "zfs_dataset_properties",
+  "title": "ZFS Dataset Properties & Workload Presets",
+  "config": {
+    "scope": "node",
+    "showInheritanceDiff": true,
+    "enableDirectIo": true,
+    "gitopsAware": true,
+    "showCliPreview": true
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "format": "kc-card-preset-v1",
+  "card_type": "zfs_dataset_tree",
+  "title": "ZFS Dataset & Zvol Explorer",
+  "config": {
+    "scope": "node",
+    "showEncryptionBadge": true,
+    "showSnapshotsSize": true,
+    "showCompressionRatio": true,
+    "gitopsAware": true
+  }
+}

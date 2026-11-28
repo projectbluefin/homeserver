@@ -1,0 +1,13 @@
+{
+  "format": "kc-card-preset-v1",
+  "card_type": "zfs_disk_power_thermal",
+  "title": "Disk Power, Spin-Down & Thermal Monitor",
+  "config": {
+    "scope": "node",
+    "tempWarnC": 45,
+    "tempCritC": 55,
+    "enableSpindownControl": true,
+    "enableApmControl": true,
+    "showNvmeThermalThrottle": true
+  }
+}

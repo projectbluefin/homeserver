@@ -1,0 +1,12 @@
+{
+  "format": "kc-card-preset-v1",
+  "card_type": "zfs_csi_storageclasses",
+  "title": "ZFS CSI StorageClasses & VolumeSnapshots",
+  "config": {
+    "scope": "node",
+    "csiDriver": "auto",
+    "showPvcBindings": true,
+    "showVolumeSnapshotClasses": true,
+    "gitopsAware": true
+  }
+}

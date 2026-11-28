@@ -1,0 +1,16 @@
+{
+  "format": "kc-card-preset-v1",
+  "card_type": "zfs_k8s_pvc_mapping",
+  "title": "ZFS to Kubernetes PVC Mapping",
+  "config": {
+    "scope": "fleet",
+    "csiDriver": "auto",
+    "supportedDrivers": [
+      "zfs.csi.openebs.io",
+      "org.democratic-csi.zfs-local-dataset",
+      "org.democratic-csi.zfs-local-zvol",
+      "host-zfs"
+    ],
+    "showOvercommitRatio": true
+  }
+}

@@ -37,6 +37,14 @@ dashboards/
 | `bluefin-homelab-control-plane` | Bluefin Homelab Control Plane | Control plane health, containerd runtime, Argo CD, Argo Workflows, Envoy Gateway, and cert-manager. | 6 |
 | `bluefin-security-posture` | Bluefin Server Security Posture | Security issues, runtime attestation, SBOMs, Trivy scans, RBAC, and network policies. | 6 |
 | `bluefin-fleet-observability` | Bluefin Fleet Observability | OpenTelemetry status, active alerts, CPU/memory trends, hardware health, and GPU overview. | 6 |
+| `bluefin-zfs-storage` | Bluefin ZFS Storage & Disks | Fleet-wide OpenZFS pool topology, physical disk & SMART health, ARC/IOPS analytics, datasets, snapshots, replication, and CSI PVC mapping. | 9 |
+| `bluefin-zfs-pools` | Bluefin ZFS Pools & VDEVs | Node-scoped pool topology, guided/expert vdev wizard with CLI preview, OpenZFS 2.3 RAIDZ expansion, Fast Dedup, scrubs, resilvers, and checkpoints. | 5 |
+| `bluefin-zfs-disks` | Bluefin ZFS Disks & Hardware | SES enclosure bay map with locate LEDs, disk inventory (`by-id`, SMR, NVMe wear), S.M.A.R.T. diagnostics, and thermal/power controls. | 4 |
+| `bluefin-zfs-datasets` | Bluefin ZFS Datasets, Encryption & CSI | Dataset/zvol tree, property inheritance editor, native encryption (TPM2/Tang-Clevis/Vault/K8s Secret), space treemap, and CSI StorageClasses. | 5 |
+| `bluefin-zfs-protection` | Bluefin ZFS Snapshots & Replication | Declarative CRD snapshot policies, CSI quiescing, Time-Machine file browser & diff, safe rollback, and cross-cluster raw-encrypted replication. | 4 |
+| `bluefin-zfs-analytics` | Bluefin ZFS Analytics & System | ARC/L2ARC telemetry, per-vdev IOPS & latency heatmaps, TXG/ZIL commit analytics, safe FIO benchmarker, and Bluefin `openzfs` sysext audit. | 5 |
+
+26 reusable ZFS card presets (`kc-card-preset-v1`) are also published under `card-presets/`. See [docs/zfs-dashboard-spec.md](docs/zfs-dashboard-spec.md) for the full CRD, CSI-agnostic, SSE, GitOps, and MCP contract.
 
 ## Using with KubeStellar Console
 

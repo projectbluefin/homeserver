@@ -1,0 +1,59 @@
+{
+  "format": "kc-dashboard-v1",
+  "name": "Bluefin ZFS Disks & Hardware",
+  "description": "Physical drive bay enclosure mapping with SES locate LEDs, full disk inventory, S.M.A.R.T. and NVMe wear diagnostics, self-test scheduling, and thermal/power controls.",
+  "exported_at": "2026-11-28T00:00:00Z",
+  "layout": {
+    "columns": 12
+  },
+  "cards": [
+    {
+      "card_type": "zfs_disk_enclosure_map",
+      "config": {
+        "scope": "node",
+        "enableLocateLed": true,
+        "showTempHeatmap": true,
+        "tempWarnC": 45,
+        "tempCritC": 55,
+        "detectSmr": true
+      },
+      "position": { "x": 0, "y": 0, "w": 12, "h": 5 }
+    },
+    {
+      "card_type": "zfs_disk_inventory",
+      "config": {
+        "scope": "node",
+        "preferById": true,
+        "detectSmr": true,
+        "showNvmeWear": true,
+        "allowWipeAndBurnIn": true,
+        "allowAssignHotSpare": true,
+        "showCliPreview": true
+      },
+      "position": { "x": 0, "y": 5, "w": 12, "h": 5 }
+    },
+    {
+      "card_type": "zfs_smart_diagnostics",
+      "config": {
+        "scope": "node",
+        "scheduleSelfTests": true,
+        "avoidScrubOverlap": true,
+        "predictiveFailureAlerts": true,
+        "trackedAttributes": [5, 187, 188, 197, 198, 199]
+      },
+      "position": { "x": 0, "y": 10, "w": 6, "h": 5 }
+    },
+    {
+      "card_type": "zfs_disk_power_thermal",
+      "config": {
+        "scope": "node",
+        "tempWarnC": 45,
+        "tempCritC": 55,
+        "enableSpindownControl": true,
+        "enableApmControl": true,
+        "showNvmeThermalThrottle": true
+      },
+      "position": { "x": 6, "y": 10, "w": 6, "h": 5 }
+    }
+  ]
+}

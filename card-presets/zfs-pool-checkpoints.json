@@ -1,0 +1,12 @@
+{
+  "format": "kc-card-preset-v1",
+  "card_type": "zfs_pool_checkpoints",
+  "title": "ZFS Pool Checkpoints & Feature Flags",
+  "config": {
+    "scope": "node",
+    "showFeatureFlagsDiff": true,
+    "allowImportExport": true,
+    "requireTypedConfirmOnUpgrade": true,
+    "showCliPreview": true
+  }
+}

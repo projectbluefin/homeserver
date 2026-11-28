@@ -1,0 +1,64 @@
+{
+  "format": "kc-dashboard-v1",
+  "name": "Bluefin ZFS Analytics & System",
+  "description": "Real-time ARC/L2ARC telemetry, per-vdev IOPS and latency heatmaps, TXG and ZIL/SLOG commit analytics, safe FIO dataset benchmarking, and Bluefin openzfs systemd-sysext audit.",
+  "exported_at": "2026-11-28T00:00:00Z",
+  "layout": {
+    "columns": 12
+  },
+  "cards": [
+    {
+      "card_type": "zfs_arc_performance",
+      "config": {
+        "scope": "node",
+        "window": "6h",
+        "showL2arc": true,
+        "showMfuMruSplit": true,
+        "showGhostHits": true,
+        "showPrefetchEfficiency": true
+      },
+      "position": { "x": 0, "y": 0, "w": 6, "h": 4 }
+    },
+    {
+      "card_type": "zfs_io_latency",
+      "config": {
+        "scope": "node",
+        "showLatencyHeatmap": true,
+        "includeVdevs": true,
+        "showQueueDepths": true
+      },
+      "position": { "x": 6, "y": 0, "w": 6, "h": 4 }
+    },
+    {
+      "card_type": "zfs_txg_zil_analytics",
+      "config": {
+        "scope": "node",
+        "showDirtyDataPressure": true,
+        "showSlogCommitLatency": true,
+        "slogRecommendationAdvisor": true
+      },
+      "position": { "x": 0, "y": 4, "w": 6, "h": 4 }
+    },
+    {
+      "card_type": "zfs_fio_benchmark",
+      "config": {
+        "scope": "node",
+        "nonDestructiveOnly": true,
+        "presets": ["seq-read", "seq-write", "rand-4k-iops", "mixed-70-30"],
+        "saveHistoricalBaselines": true
+      },
+      "position": { "x": 6, "y": 4, "w": 6, "h": 4 }
+    },
+    {
+      "card_type": "zfs_sysext_audit",
+      "config": {
+        "scope": "node",
+        "showSysextParity": true,
+        "coordinateOsUpgradeReboot": true,
+        "includeZpoolHistory": true,
+        "includeZfsJobAuditLog": true
+      },
+      "position": { "x": 0, "y": 8, "w": 12, "h": 4 }
+    }
+  ]
+}

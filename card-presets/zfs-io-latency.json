@@ -1,0 +1,11 @@
+{
+  "format": "kc-card-preset-v1",
+  "card_type": "zfs_io_latency",
+  "title": "ZFS I/O & Latency Heatmap",
+  "config": {
+    "scope": "node",
+    "showLatencyHeatmap": true,
+    "includeVdevs": true,
+    "showQueueDepths": true
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "format": "kc-card-preset-v1",
+  "card_type": "zfs_disk_inventory",
+  "title": "ZFS Physical Disk Inventory",
+  "config": {
+    "scope": "node",
+    "preferById": true,
+    "detectSmr": true,
+    "showNvmeWear": true,
+    "allowWipeAndBurnIn": true,
+    "allowAssignHotSpare": true
+  }
+}

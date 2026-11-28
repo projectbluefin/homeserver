@@ -1,0 +1,15 @@
+{
+  "format": "kc-card-preset-v1",
+  "card_type": "zfs_pool_wizard",
+  "title": "ZFS Pool Creation Wizard",
+  "config": {
+    "scope": "node",
+    "modes": [
+      "guided",
+      "expert"
+    ],
+    "defaultMode": "guided",
+    "showCliPreview": true,
+    "gitopsAware": true
+  }
+}

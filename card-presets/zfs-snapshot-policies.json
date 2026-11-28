@@ -1,0 +1,12 @@
+{
+  "format": "kc-card-preset-v1",
+  "card_type": "zfs_snapshot_policies",
+  "title": "Declarative ZFS Snapshot Policies",
+  "config": {
+    "scope": "node",
+    "crdGroup": "storage.bluefin.io/v1alpha1",
+    "csiQuiescingHooks": true,
+    "enableBookmarks": true,
+    "gitopsAware": true
+  }
+}

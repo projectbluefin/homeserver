@@ -1,0 +1,12 @@
+{
+  "format": "kc-card-preset-v1",
+  "card_type": "zfs_scrub_resilver_manager",
+  "title": "ZFS Scrub, Resilver & TRIM Manager",
+  "config": {
+    "scope": "node",
+    "enableTrimSchedule": true,
+    "allowPauseResume": true,
+    "allowPriorityThrottle": true,
+    "gitopsAware": true
+  }
+}

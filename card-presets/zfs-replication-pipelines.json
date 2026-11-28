@@ -1,0 +1,13 @@
+{
+  "format": "kc-card-preset-v1",
+  "card_type": "zfs_replication_pipelines",
+  "title": "Cross-Cluster ZFS Replication Pipelines",
+  "config": {
+    "scope": "fleet",
+    "crossClusterTargets": true,
+    "supportsRawEncrypted": true,
+    "supportsResumableTokens": true,
+    "bandwidthThrottling": true,
+    "gitopsAware": true
+  }
+}

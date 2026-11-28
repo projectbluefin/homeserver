@@ -1,0 +1,11 @@
+{
+  "format": "kc-card-preset-v1",
+  "card_type": "zfs_txg_zil_analytics",
+  "title": "ZFS TXG & ZIL/SLOG Commit Analytics",
+  "config": {
+    "scope": "node",
+    "showDirtyDataPressure": true,
+    "showSlogCommitLatency": true,
+    "slogRecommendationAdvisor": true
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "format": "kc-card-preset-v1",
+  "card_type": "zfs_sysext_audit",
+  "title": "Bluefin OpenZFS Sysext & Audit Log",
+  "config": {
+    "scope": "node",
+    "showSysextParity": true,
+    "coordinateOsUpgradeReboot": true,
+    "includeZpoolHistory": true,
+    "includeZfsJobAuditLog": true
+  }
+}

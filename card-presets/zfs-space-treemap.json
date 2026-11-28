@@ -1,0 +1,15 @@
+{
+  "format": "kc-card-preset-v1",
+  "card_type": "zfs_space_treemap",
+  "title": "ZFS Space Breakdown Treemap",
+  "config": {
+    "scope": "node",
+    "breakdown": [
+      "referenced",
+      "snapshots",
+      "children",
+      "reservations"
+    ],
+    "showLogicalVsPhysical": true
+  }
+}

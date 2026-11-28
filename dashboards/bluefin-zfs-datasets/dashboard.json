@@ -1,0 +1,86 @@
+{
+  "format": "kc-dashboard-v1",
+  "name": "Bluefin ZFS Datasets, Encryption & CSI",
+  "description": "Hierarchical ZFS dataset and zvol explorer, property inheritance editor with workload presets, native encryption with TPM2/Tang-Clevis and Vault/K8s Secret unlock, space treemap, and CSI StorageClass binding.",
+  "exported_at": "2026-11-28T00:00:00Z",
+  "layout": {
+    "columns": 12
+  },
+  "cards": [
+    {
+      "card_type": "zfs_dataset_tree",
+      "config": {
+        "scope": "node",
+        "showEncryptionBadge": true,
+        "showSnapshotsSize": true,
+        "showCompressionRatio": true,
+        "gitopsAware": true,
+        "showCliPreview": true
+      },
+      "position": { "x": 0, "y": 0, "w": 12, "h": 5 }
+    },
+    {
+      "card_type": "zfs_dataset_properties",
+      "config": {
+        "scope": "node",
+        "showInheritanceDiff": true,
+        "enableDirectIo": true,
+        "workloadPresets": [
+          "postgresql",
+          "mysql",
+          "kubernetes-pvc",
+          "kvm-zvol",
+          "media-large-files",
+          "cold-archive"
+        ],
+        "gitopsAware": true,
+        "showCliPreview": true
+      },
+      "position": { "x": 0, "y": 5, "w": 6, "h": 5 }
+    },
+    {
+      "card_type": "zfs_encryption_keys",
+      "config": {
+        "scope": "node",
+        "keyProviders": [
+          "tpm2",
+          "tang-clevis",
+          "kubernetes-secret",
+          "hashicorp-vault",
+          "passphrase",
+          "raw-keyfile"
+        ],
+        "allowKeyRotation": true,
+        "showEncryptionRoots": true,
+        "gitopsAware": true
+      },
+      "position": { "x": 6, "y": 5, "w": 6, "h": 5 }
+    },
+    {
+      "card_type": "zfs_space_treemap",
+      "config": {
+        "scope": "node",
+        "breakdown": ["referenced", "snapshots", "children", "reservations"],
+        "showLogicalVsPhysical": true
+      },
+      "position": { "x": 0, "y": 10, "w": 6, "h": 4 }
+    },
+    {
+      "card_type": "zfs_csi_storageclasses",
+      "config": {
+        "scope": "node",
+        "csiDriver": "auto",
+        "supportedDrivers": [
+          "zfs.csi.openebs.io",
+          "org.democratic-csi.zfs-local-dataset",
+          "org.democratic-csi.zfs-local-zvol",
+          "host-zfs"
+        ],
+        "showPvcBindings": true,
+        "showVolumeSnapshotClasses": true,
+        "gitopsAware": true
+      },
+      "position": { "x": 6, "y": 10, "w": 6, "h": 4 }
+    }
+  ]
+}
