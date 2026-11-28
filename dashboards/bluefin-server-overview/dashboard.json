@@ -1,0 +1,41 @@
+{
+  "format": "kc-dashboard-v1",
+  "name": "Bluefin Server Overview",
+  "description": "Cluster health, node conditions, compute utilization, OS upgrades, pod issues, and event stream for Bluefin Server nodes.",
+  "exported_at": "2026-11-28T00:00:00Z",
+  "layout": {
+    "columns": 12
+  },
+  "cards": [
+    {
+      "card_type": "cluster_health",
+      "config": {},
+      "position": { "x": 0, "y": 0, "w": 6, "h": 4 }
+    },
+    {
+      "card_type": "node_conditions",
+      "config": {},
+      "position": { "x": 6, "y": 0, "w": 6, "h": 4 }
+    },
+    {
+      "card_type": "compute_overview",
+      "config": {},
+      "position": { "x": 0, "y": 4, "w": 6, "h": 4 }
+    },
+    {
+      "card_type": "upgrade_status",
+      "config": {},
+      "position": { "x": 6, "y": 4, "w": 6, "h": 4 }
+    },
+    {
+      "card_type": "pod_issues",
+      "config": {},
+      "position": { "x": 0, "y": 8, "w": 6, "h": 4 }
+    },
+    {
+      "card_type": "event_stream",
+      "config": {},
+      "position": { "x": 6, "y": 8, "w": 6, "h": 4 }
+    }
+  ]
+}

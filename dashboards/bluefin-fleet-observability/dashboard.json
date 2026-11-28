@@ -1,0 +1,41 @@
+{
+  "format": "kc-dashboard-v1",
+  "name": "Bluefin Fleet Observability",
+  "description": "OpenTelemetry collector status, active alerts, CPU and memory trends, hardware health, and GPU overview across Bluefin Server fleets.",
+  "exported_at": "2026-11-28T00:00:00Z",
+  "layout": {
+    "columns": 12
+  },
+  "cards": [
+    {
+      "card_type": "otel_status",
+      "config": {},
+      "position": { "x": 0, "y": 0, "w": 6, "h": 4 }
+    },
+    {
+      "card_type": "active_alerts",
+      "config": {},
+      "position": { "x": 6, "y": 0, "w": 6, "h": 4 }
+    },
+    {
+      "card_type": "cpu_trend",
+      "config": {},
+      "position": { "x": 0, "y": 4, "w": 6, "h": 4 }
+    },
+    {
+      "card_type": "memory_trend",
+      "config": {},
+      "position": { "x": 6, "y": 4, "w": 6, "h": 4 }
+    },
+    {
+      "card_type": "hardware_health",
+      "config": {},
+      "position": { "x": 0, "y": 8, "w": 6, "h": 4 }
+    },
+    {
+      "card_type": "gpu_overview",
+      "config": {},
+      "position": { "x": 6, "y": 8, "w": 6, "h": 4 }
+    }
+  ]
+}

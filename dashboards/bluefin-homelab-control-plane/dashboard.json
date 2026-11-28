@@ -1,0 +1,41 @@
+{
+  "format": "kc-dashboard-v1",
+  "name": "Bluefin Homelab Control Plane",
+  "description": "Control plane health, containerd runtime, Argo CD applications, Argo Workflows, Envoy Gateway, and cert-manager for Bluefin Server Homelab clusters.",
+  "exported_at": "2026-11-28T00:00:00Z",
+  "layout": {
+    "columns": 12
+  },
+  "cards": [
+    {
+      "card_type": "control_plane_health",
+      "config": {},
+      "position": { "x": 0, "y": 0, "w": 6, "h": 4 }
+    },
+    {
+      "card_type": "containerd_status",
+      "config": {},
+      "position": { "x": 6, "y": 0, "w": 6, "h": 4 }
+    },
+    {
+      "card_type": "argocd_applications",
+      "config": {},
+      "position": { "x": 0, "y": 4, "w": 6, "h": 4 }
+    },
+    {
+      "card_type": "workflow_matrix",
+      "config": {},
+      "position": { "x": 6, "y": 4, "w": 6, "h": 4 }
+    },
+    {
+      "card_type": "envoy_status",
+      "config": {},
+      "position": { "x": 0, "y": 8, "w": 6, "h": 4 }
+    },
+    {
+      "card_type": "cert_manager",
+      "config": {},
+      "position": { "x": 6, "y": 8, "w": 6, "h": 4 }
+    }
+  ]
+}

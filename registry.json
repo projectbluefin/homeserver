@@ -1,0 +1,71 @@
+{
+  "version": "2.0.0",
+  "updatedAt": "2026-11-28T00:00:00Z",
+  "items": [
+    {
+      "id": "bluefin-server-overview",
+      "name": "Bluefin Server Overview",
+      "description": "Cluster health, node conditions, compute utilization, OS upgrades, pod issues, and event stream for Bluefin Server nodes.",
+      "author": "projectbluefin",
+      "version": "1.0.0",
+      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/dashboards/main/dashboards/bluefin-server-overview/dashboard.json",
+      "tags": [
+        "bluefin-server",
+        "sre",
+        "monitoring",
+        "overview"
+      ],
+      "cardCount": 6,
+      "type": "dashboard"
+    },
+    {
+      "id": "bluefin-homelab-control-plane",
+      "name": "Bluefin Homelab Control Plane",
+      "description": "Control plane health, containerd runtime, Argo CD applications, Argo Workflows, Envoy Gateway, and cert-manager for Bluefin Server Homelab clusters.",
+      "author": "projectbluefin",
+      "version": "1.0.0",
+      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/dashboards/main/dashboards/bluefin-homelab-control-plane/dashboard.json",
+      "tags": [
+        "bluefin-server",
+        "homelab",
+        "control-plane",
+        "argocd"
+      ],
+      "cardCount": 6,
+      "type": "dashboard"
+    },
+    {
+      "id": "bluefin-security-posture",
+      "name": "Bluefin Server Security Posture",
+      "description": "Security issues, runtime attestation, SBOMs, Trivy vulnerability scans, namespace RBAC, and network policies for Bluefin Server.",
+      "author": "projectbluefin",
+      "version": "1.0.0",
+      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/dashboards/main/dashboards/bluefin-security-posture/dashboard.json",
+      "tags": [
+        "bluefin-server",
+        "security",
+        "compliance",
+        "rbac"
+      ],
+      "cardCount": 6,
+      "type": "dashboard"
+    },
+    {
+      "id": "bluefin-fleet-observability",
+      "name": "Bluefin Fleet Observability",
+      "description": "OpenTelemetry collector status, active alerts, CPU and memory trends, hardware health, and GPU overview across Bluefin Server fleets.",
+      "author": "projectbluefin",
+      "version": "1.0.0",
+      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/dashboards/main/dashboards/bluefin-fleet-observability/dashboard.json",
+      "tags": [
+        "bluefin-server",
+        "observability",
+        "monitoring",
+        "gpu"
+      ],
+      "cardCount": 6,
+      "type": "dashboard"
+    }
+  ],
+  "presets": []
+}

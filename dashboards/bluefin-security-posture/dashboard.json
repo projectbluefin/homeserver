@@ -1,0 +1,41 @@
+{
+  "format": "kc-dashboard-v1",
+  "name": "Bluefin Server Security Posture",
+  "description": "Security issues, runtime attestation, SBOMs, Trivy vulnerability scans, namespace RBAC, and network policies for Bluefin Server.",
+  "exported_at": "2026-11-28T00:00:00Z",
+  "layout": {
+    "columns": 12
+  },
+  "cards": [
+    {
+      "card_type": "security_issues",
+      "config": {},
+      "position": { "x": 0, "y": 0, "w": 12, "h": 4 }
+    },
+    {
+      "card_type": "runtime_attestation",
+      "config": {},
+      "position": { "x": 0, "y": 4, "w": 6, "h": 4 }
+    },
+    {
+      "card_type": "sbom_dashboard",
+      "config": {},
+      "position": { "x": 6, "y": 4, "w": 6, "h": 4 }
+    },
+    {
+      "card_type": "trivy_scan",
+      "config": {},
+      "position": { "x": 0, "y": 8, "w": 6, "h": 4 }
+    },
+    {
+      "card_type": "namespace_rbac",
+      "config": {},
+      "position": { "x": 6, "y": 8, "w": 6, "h": 4 }
+    },
+    {
+      "card_type": "network_policies",
+      "config": {},
+      "position": { "x": 0, "y": 12, "w": 12, "h": 4 }
+    }
+  ]
+}
