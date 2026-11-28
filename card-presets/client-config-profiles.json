@@ -1,0 +1,22 @@
+{
+  "format": "kc-card-preset-v1",
+  "card_type": "client_config_profiles",
+  "title": "Declarative Workstation Configs & Apps",
+  "config": {
+    "scope": "device",
+    "backend": "flightctl",
+    "sources": [
+      "git",
+      "inline",
+      "http",
+      "k8s-secret",
+      "flatpak",
+      "brewfile"
+    ],
+    "showRenderedConfig": true,
+    "showSystemdUnits": true,
+    "showLifecycleHooks": true,
+    "gitopsAware": true,
+    "showDriftDiff": true
+  }
+}

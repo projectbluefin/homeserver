@@ -8,7 +8,7 @@
       "description": "Cluster health, node conditions, compute utilization, OS upgrades, pod issues, and event stream for Bluefin Server nodes.",
       "author": "projectbluefin",
       "version": "1.0.0",
-      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/dashboards/main/dashboards/bluefin-server-overview/dashboard.json",
+      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/homeserver/main/dashboards/bluefin-server-overview/dashboard.json",
       "tags": [
         "bluefin-server",
         "sre",
@@ -24,7 +24,7 @@
       "description": "Control plane health, containerd runtime, Argo CD applications, Argo Workflows, Envoy Gateway, and cert-manager for Bluefin Server Homelab clusters.",
       "author": "projectbluefin",
       "version": "1.0.0",
-      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/dashboards/main/dashboards/bluefin-homelab-control-plane/dashboard.json",
+      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/homeserver/main/dashboards/bluefin-homelab-control-plane/dashboard.json",
       "tags": [
         "bluefin-server",
         "homelab",
@@ -40,7 +40,7 @@
       "description": "Security issues, runtime attestation, SBOMs, Trivy vulnerability scans, namespace RBAC, and network policies for Bluefin Server.",
       "author": "projectbluefin",
       "version": "1.0.0",
-      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/dashboards/main/dashboards/bluefin-security-posture/dashboard.json",
+      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/homeserver/main/dashboards/bluefin-security-posture/dashboard.json",
       "tags": [
         "bluefin-server",
         "security",
@@ -56,7 +56,7 @@
       "description": "OpenTelemetry collector status, active alerts, CPU and memory trends, hardware health, and GPU overview across Bluefin Server fleets.",
       "author": "projectbluefin",
       "version": "1.0.0",
-      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/dashboards/main/dashboards/bluefin-fleet-observability/dashboard.json",
+      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/homeserver/main/dashboards/bluefin-fleet-observability/dashboard.json",
       "tags": [
         "bluefin-server",
         "observability",
@@ -72,7 +72,7 @@
       "description": "Fleet-wide OpenZFS pool topology, physical disk & SMART health, ARC/IOPS analytics, datasets, snapshots, replication, and CSI PVC mapping for Bluefin Server.",
       "author": "projectbluefin",
       "version": "1.0.0",
-      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/dashboards/main/dashboards/bluefin-zfs-storage/dashboard.json",
+      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/homeserver/main/dashboards/bluefin-zfs-storage/dashboard.json",
       "tags": [
         "bluefin-server",
         "zfs",
@@ -89,7 +89,7 @@
       "description": "Node-scoped ZFS pool topology, guided and expert vdev creation wizard with CLI preview, OpenZFS 2.3 RAIDZ expansion, Fast Dedup, scrubs, resilvers, and pool checkpoints.",
       "author": "projectbluefin",
       "version": "1.0.0",
-      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/dashboards/main/dashboards/bluefin-zfs-pools/dashboard.json",
+      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/homeserver/main/dashboards/bluefin-zfs-pools/dashboard.json",
       "tags": [
         "bluefin-server",
         "zfs",
@@ -106,7 +106,7 @@
       "description": "Physical drive bay enclosure mapping with SES locate LEDs, full disk inventory, S.M.A.R.T. and NVMe wear diagnostics, self-test scheduling, and thermal/power controls.",
       "author": "projectbluefin",
       "version": "1.0.0",
-      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/dashboards/main/dashboards/bluefin-zfs-disks/dashboard.json",
+      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/homeserver/main/dashboards/bluefin-zfs-disks/dashboard.json",
       "tags": [
         "bluefin-server",
         "zfs",
@@ -123,7 +123,7 @@
       "description": "Hierarchical ZFS dataset and zvol explorer, property inheritance editor with workload presets, native encryption with TPM2/Tang-Clevis and Vault/K8s Secret unlock, space treemap, and CSI StorageClass binding.",
       "author": "projectbluefin",
       "version": "1.0.0",
-      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/dashboards/main/dashboards/bluefin-zfs-datasets/dashboard.json",
+      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/homeserver/main/dashboards/bluefin-zfs-datasets/dashboard.json",
       "tags": [
         "bluefin-server",
         "zfs",
@@ -140,7 +140,7 @@
       "description": "Declarative CRD-driven snapshot retention policies, CSI quiescing hooks, Time-Machine snapshot file browser and diff, safe rollback, and cross-cluster raw-encrypted replication pipelines.",
       "author": "projectbluefin",
       "version": "1.0.0",
-      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/dashboards/main/dashboards/bluefin-zfs-protection/dashboard.json",
+      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/homeserver/main/dashboards/bluefin-zfs-protection/dashboard.json",
       "tags": [
         "bluefin-server",
         "zfs",
@@ -157,7 +157,7 @@
       "description": "Real-time ARC/L2ARC telemetry, per-vdev IOPS and latency heatmaps, TXG and ZIL/SLOG commit analytics, safe FIO dataset benchmarking, and Bluefin openzfs systemd-sysext audit.",
       "author": "projectbluefin",
       "version": "1.0.0",
-      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/dashboards/main/dashboards/bluefin-zfs-analytics/dashboard.json",
+      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/homeserver/main/dashboards/bluefin-zfs-analytics/dashboard.json",
       "tags": [
         "bluefin-server",
         "zfs",
@@ -167,16 +167,178 @@
       ],
       "cardCount": 5,
       "type": "dashboard"
+    },
+    {
+      "id": "bluefin-client-fleet",
+      "name": "Bluefin Workstation Fleet",
+      "description": "Enroll and manage Bluefin bootc workstations from Bluefin Server using Flight Control, Argo CD, cert-manager, Trivy, and OpenTelemetry.",
+      "author": "projectbluefin",
+      "version": "1.0.0",
+      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/homeserver/main/dashboards/bluefin-client-fleet/dashboard.json",
+      "tags": [
+        "bluefin-server",
+        "workstations",
+        "bootc",
+        "flightctl",
+        "fleet"
+      ],
+      "cardCount": 8,
+      "type": "dashboard"
+    },
+    {
+      "id": "bluefin-client-device",
+      "name": "Bluefin Workstation Detail & Remote Management",
+      "description": "Device-scoped Bluefin workstation inspection, bootc deployment history, declarative config profiles, audited reverse-mTLS console, and OpenTelemetry health.",
+      "author": "projectbluefin",
+      "version": "1.0.0",
+      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/homeserver/main/dashboards/bluefin-client-device/dashboard.json",
+      "tags": [
+        "bluefin-server",
+        "workstations",
+        "bootc",
+        "flightctl",
+        "console"
+      ],
+      "cardCount": 5,
+      "type": "dashboard"
     }
   ],
   "presets": [
+    {
+      "id": "client-bootc-rollout",
+      "name": "bootc Fleet Rollout & Canary Rings",
+      "description": "KubeStellar Console card preset for bootc Fleet Rollout & Canary Rings (client_bootc_rollout).",
+      "author": "projectbluefin",
+      "version": "1.0.0",
+      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/homeserver/main/card-presets/client-bootc-rollout.json",
+      "tags": [
+        "bluefin-server",
+        "workstations",
+        "bootc",
+        "flightctl"
+      ],
+      "cardType": "client_bootc_rollout",
+      "type": "card-preset"
+    },
+    {
+      "id": "client-config-profiles",
+      "name": "Declarative Workstation Configs & Apps",
+      "description": "KubeStellar Console card preset for Declarative Workstation Configs & Apps (client_config_profiles).",
+      "author": "projectbluefin",
+      "version": "1.0.0",
+      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/homeserver/main/card-presets/client-config-profiles.json",
+      "tags": [
+        "bluefin-server",
+        "workstations",
+        "bootc",
+        "flightctl"
+      ],
+      "cardType": "client_config_profiles",
+      "type": "card-preset"
+    },
+    {
+      "id": "client-device-detail",
+      "name": "Workstation Identity, bootc & Lifecycle",
+      "description": "KubeStellar Console card preset for Workstation Identity, bootc & Lifecycle (client_device_detail).",
+      "author": "projectbluefin",
+      "version": "1.0.0",
+      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/homeserver/main/card-presets/client-device-detail.json",
+      "tags": [
+        "bluefin-server",
+        "workstations",
+        "bootc",
+        "flightctl"
+      ],
+      "cardType": "client_device_detail",
+      "type": "card-preset"
+    },
+    {
+      "id": "client-device-inventory",
+      "name": "Enrolled Bluefin Workstations",
+      "description": "KubeStellar Console card preset for Enrolled Bluefin Workstations (client_device_inventory).",
+      "author": "projectbluefin",
+      "version": "1.0.0",
+      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/homeserver/main/card-presets/client-device-inventory.json",
+      "tags": [
+        "bluefin-server",
+        "workstations",
+        "bootc",
+        "flightctl"
+      ],
+      "cardType": "client_device_inventory",
+      "type": "card-preset"
+    },
+    {
+      "id": "client-enrollment-queue",
+      "name": "Workstation Enrollment Queue & Token Generator",
+      "description": "KubeStellar Console card preset for Workstation Enrollment Queue & Token Generator (client_enrollment_queue).",
+      "author": "projectbluefin",
+      "version": "1.0.0",
+      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/homeserver/main/card-presets/client-enrollment-queue.json",
+      "tags": [
+        "bluefin-server",
+        "workstations",
+        "bootc",
+        "flightctl"
+      ],
+      "cardType": "client_enrollment_queue",
+      "type": "card-preset"
+    },
+    {
+      "id": "client-fleet-stats",
+      "name": "Bluefin Workstation Fleet Stats",
+      "description": "KubeStellar Console card preset for Bluefin Workstation Fleet Stats (client_fleet_stats).",
+      "author": "projectbluefin",
+      "version": "1.0.0",
+      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/homeserver/main/card-presets/client-fleet-stats.json",
+      "tags": [
+        "bluefin-server",
+        "workstations",
+        "bootc",
+        "flightctl"
+      ],
+      "cardType": "client_fleet_stats",
+      "type": "card-preset"
+    },
+    {
+      "id": "client-remote-console",
+      "name": "Audited Remote Workstation Console",
+      "description": "KubeStellar Console card preset for Audited Remote Workstation Console (client_remote_console).",
+      "author": "projectbluefin",
+      "version": "1.0.0",
+      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/homeserver/main/card-presets/client-remote-console.json",
+      "tags": [
+        "bluefin-server",
+        "workstations",
+        "bootc",
+        "flightctl"
+      ],
+      "cardType": "client_remote_console",
+      "type": "card-preset"
+    },
+    {
+      "id": "client-telemetry-health",
+      "name": "Workstation OpenTelemetry Health",
+      "description": "KubeStellar Console card preset for Workstation OpenTelemetry Health (client_telemetry_health).",
+      "author": "projectbluefin",
+      "version": "1.0.0",
+      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/homeserver/main/card-presets/client-telemetry-health.json",
+      "tags": [
+        "bluefin-server",
+        "workstations",
+        "bootc",
+        "otel"
+      ],
+      "cardType": "client_telemetry_health",
+      "type": "card-preset"
+    },
     {
       "id": "zfs-arc-performance",
       "name": "ZFS ARC & L2ARC Performance",
       "description": "KubeStellar Console card preset for ZFS ARC & L2ARC Performance (zfs_arc_performance).",
       "author": "projectbluefin",
       "version": "1.0.0",
-      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/dashboards/main/card-presets/zfs-arc-performance.json",
+      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/homeserver/main/card-presets/zfs-arc-performance.json",
       "tags": [
         "bluefin-server",
         "zfs",
@@ -191,7 +353,7 @@
       "description": "KubeStellar Console card preset for ZFS CSI StorageClasses & VolumeSnapshots (zfs_csi_storageclasses).",
       "author": "projectbluefin",
       "version": "1.0.0",
-      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/dashboards/main/card-presets/zfs-csi-storageclasses.json",
+      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/homeserver/main/card-presets/zfs-csi-storageclasses.json",
       "tags": [
         "bluefin-server",
         "zfs",
@@ -206,7 +368,7 @@
       "description": "KubeStellar Console card preset for ZFS Dataset Properties & Workload Presets (zfs_dataset_properties).",
       "author": "projectbluefin",
       "version": "1.0.0",
-      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/dashboards/main/card-presets/zfs-dataset-properties.json",
+      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/homeserver/main/card-presets/zfs-dataset-properties.json",
       "tags": [
         "bluefin-server",
         "zfs",
@@ -221,7 +383,7 @@
       "description": "KubeStellar Console card preset for ZFS Dataset & Zvol Explorer (zfs_dataset_tree).",
       "author": "projectbluefin",
       "version": "1.0.0",
-      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/dashboards/main/card-presets/zfs-dataset-tree.json",
+      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/homeserver/main/card-presets/zfs-dataset-tree.json",
       "tags": [
         "bluefin-server",
         "zfs",
@@ -236,7 +398,7 @@
       "description": "KubeStellar Console card preset for ZFS Disk Enclosure Bay Map (zfs_disk_enclosure_map).",
       "author": "projectbluefin",
       "version": "1.0.0",
-      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/dashboards/main/card-presets/zfs-disk-enclosure-map.json",
+      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/homeserver/main/card-presets/zfs-disk-enclosure-map.json",
       "tags": [
         "bluefin-server",
         "zfs",
@@ -251,7 +413,7 @@
       "description": "KubeStellar Console card preset for ZFS Physical Disk Inventory (zfs_disk_inventory).",
       "author": "projectbluefin",
       "version": "1.0.0",
-      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/dashboards/main/card-presets/zfs-disk-inventory.json",
+      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/homeserver/main/card-presets/zfs-disk-inventory.json",
       "tags": [
         "bluefin-server",
         "zfs",
@@ -266,7 +428,7 @@
       "description": "KubeStellar Console card preset for Disk Power, Spin-Down & Thermal Monitor (zfs_disk_power_thermal).",
       "author": "projectbluefin",
       "version": "1.0.0",
-      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/dashboards/main/card-presets/zfs-disk-power-thermal.json",
+      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/homeserver/main/card-presets/zfs-disk-power-thermal.json",
       "tags": [
         "bluefin-server",
         "zfs",
@@ -281,7 +443,7 @@
       "description": "KubeStellar Console card preset for ZFS Native Encryption & Key Providers (zfs_encryption_keys).",
       "author": "projectbluefin",
       "version": "1.0.0",
-      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/dashboards/main/card-presets/zfs-encryption-keys.json",
+      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/homeserver/main/card-presets/zfs-encryption-keys.json",
       "tags": [
         "bluefin-server",
         "zfs",
@@ -296,7 +458,7 @@
       "description": "KubeStellar Console card preset for ZFS Events, ZED & SMART Alerts (zfs_events_alerts).",
       "author": "projectbluefin",
       "version": "1.0.0",
-      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/dashboards/main/card-presets/zfs-events-alerts.json",
+      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/homeserver/main/card-presets/zfs-events-alerts.json",
       "tags": [
         "bluefin-server",
         "zfs",
@@ -311,7 +473,7 @@
       "description": "KubeStellar Console card preset for Safe FIO Dataset Benchmarker (zfs_fio_benchmark).",
       "author": "projectbluefin",
       "version": "1.0.0",
-      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/dashboards/main/card-presets/zfs-fio-benchmark.json",
+      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/homeserver/main/card-presets/zfs-fio-benchmark.json",
       "tags": [
         "bluefin-server",
         "zfs",
@@ -326,7 +488,7 @@
       "description": "KubeStellar Console card preset for ZFS Fleet Stats (zfs_fleet_stats).",
       "author": "projectbluefin",
       "version": "1.0.0",
-      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/dashboards/main/card-presets/zfs-fleet-stats.json",
+      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/homeserver/main/card-presets/zfs-fleet-stats.json",
       "tags": [
         "bluefin-server",
         "zfs",
@@ -341,7 +503,7 @@
       "description": "KubeStellar Console card preset for ZFS I/O & Latency Heatmap (zfs_io_latency).",
       "author": "projectbluefin",
       "version": "1.0.0",
-      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/dashboards/main/card-presets/zfs-io-latency.json",
+      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/homeserver/main/card-presets/zfs-io-latency.json",
       "tags": [
         "bluefin-server",
         "zfs",
@@ -356,7 +518,7 @@
       "description": "KubeStellar Console card preset for ZFS to Kubernetes PVC Mapping (zfs_k8s_pvc_mapping).",
       "author": "projectbluefin",
       "version": "1.0.0",
-      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/dashboards/main/card-presets/zfs-k8s-pvc-mapping.json",
+      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/homeserver/main/card-presets/zfs-k8s-pvc-mapping.json",
       "tags": [
         "bluefin-server",
         "zfs",
@@ -371,7 +533,7 @@
       "description": "KubeStellar Console card preset for ZFS Pool Checkpoints & Feature Flags (zfs_pool_checkpoints).",
       "author": "projectbluefin",
       "version": "1.0.0",
-      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/dashboards/main/card-presets/zfs-pool-checkpoints.json",
+      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/homeserver/main/card-presets/zfs-pool-checkpoints.json",
       "tags": [
         "bluefin-server",
         "zfs",
@@ -386,7 +548,7 @@
       "description": "KubeStellar Console card preset for ZFS Pool & VDEV Topology (zfs_pool_topology).",
       "author": "projectbluefin",
       "version": "1.0.0",
-      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/dashboards/main/card-presets/zfs-pool-topology.json",
+      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/homeserver/main/card-presets/zfs-pool-topology.json",
       "tags": [
         "bluefin-server",
         "zfs",
@@ -401,7 +563,7 @@
       "description": "KubeStellar Console card preset for ZFS Pool Creation Wizard (zfs_pool_wizard).",
       "author": "projectbluefin",
       "version": "1.0.0",
-      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/dashboards/main/card-presets/zfs-pool-wizard.json",
+      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/homeserver/main/card-presets/zfs-pool-wizard.json",
       "tags": [
         "bluefin-server",
         "zfs",
@@ -416,7 +578,7 @@
       "description": "KubeStellar Console card preset for ZFS Scrub, Resilver & RPO Status (zfs_protection_status).",
       "author": "projectbluefin",
       "version": "1.0.0",
-      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/dashboards/main/card-presets/zfs-protection-status.json",
+      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/homeserver/main/card-presets/zfs-protection-status.json",
       "tags": [
         "bluefin-server",
         "zfs",
@@ -431,7 +593,7 @@
       "description": "KubeStellar Console card preset for OpenZFS 2.3 RAIDZ Expansion & Fast Dedup (zfs_raidz_expansion).",
       "author": "projectbluefin",
       "version": "1.0.0",
-      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/dashboards/main/card-presets/zfs-raidz-expansion.json",
+      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/homeserver/main/card-presets/zfs-raidz-expansion.json",
       "tags": [
         "bluefin-server",
         "zfs",
@@ -446,7 +608,7 @@
       "description": "KubeStellar Console card preset for Cross-Cluster ZFS Replication Pipelines (zfs_replication_pipelines).",
       "author": "projectbluefin",
       "version": "1.0.0",
-      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/dashboards/main/card-presets/zfs-replication-pipelines.json",
+      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/homeserver/main/card-presets/zfs-replication-pipelines.json",
       "tags": [
         "bluefin-server",
         "zfs",
@@ -461,7 +623,7 @@
       "description": "KubeStellar Console card preset for ZFS Scrub, Resilver & TRIM Manager (zfs_scrub_resilver_manager).",
       "author": "projectbluefin",
       "version": "1.0.0",
-      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/dashboards/main/card-presets/zfs-scrub-resilver-manager.json",
+      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/homeserver/main/card-presets/zfs-scrub-resilver-manager.json",
       "tags": [
         "bluefin-server",
         "zfs",
@@ -476,7 +638,7 @@
       "description": "KubeStellar Console card preset for S.M.A.R.T. & NVMe Diagnostics (zfs_smart_diagnostics).",
       "author": "projectbluefin",
       "version": "1.0.0",
-      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/dashboards/main/card-presets/zfs-smart-diagnostics.json",
+      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/homeserver/main/card-presets/zfs-smart-diagnostics.json",
       "tags": [
         "bluefin-server",
         "zfs",
@@ -491,7 +653,7 @@
       "description": "KubeStellar Console card preset for ZFS Time-Machine Snapshot Explorer & Diff (zfs_snapshot_explorer).",
       "author": "projectbluefin",
       "version": "1.0.0",
-      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/dashboards/main/card-presets/zfs-snapshot-explorer.json",
+      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/homeserver/main/card-presets/zfs-snapshot-explorer.json",
       "tags": [
         "bluefin-server",
         "zfs",
@@ -506,7 +668,7 @@
       "description": "KubeStellar Console card preset for Declarative ZFS Snapshot Policies (zfs_snapshot_policies).",
       "author": "projectbluefin",
       "version": "1.0.0",
-      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/dashboards/main/card-presets/zfs-snapshot-policies.json",
+      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/homeserver/main/card-presets/zfs-snapshot-policies.json",
       "tags": [
         "bluefin-server",
         "zfs",
@@ -521,7 +683,7 @@
       "description": "KubeStellar Console card preset for ZFS Space Breakdown Treemap (zfs_space_treemap).",
       "author": "projectbluefin",
       "version": "1.0.0",
-      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/dashboards/main/card-presets/zfs-space-treemap.json",
+      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/homeserver/main/card-presets/zfs-space-treemap.json",
       "tags": [
         "bluefin-server",
         "zfs",
@@ -536,7 +698,7 @@
       "description": "KubeStellar Console card preset for Bluefin OpenZFS Sysext & Audit Log (zfs_sysext_audit).",
       "author": "projectbluefin",
       "version": "1.0.0",
-      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/dashboards/main/card-presets/zfs-sysext-audit.json",
+      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/homeserver/main/card-presets/zfs-sysext-audit.json",
       "tags": [
         "bluefin-server",
         "zfs",
@@ -551,7 +713,7 @@
       "description": "KubeStellar Console card preset for ZFS TXG & ZIL/SLOG Commit Analytics (zfs_txg_zil_analytics).",
       "author": "projectbluefin",
       "version": "1.0.0",
-      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/dashboards/main/card-presets/zfs-txg-zil-analytics.json",
+      "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/homeserver/main/card-presets/zfs-txg-zil-analytics.json",
       "tags": [
         "bluefin-server",
         "zfs",

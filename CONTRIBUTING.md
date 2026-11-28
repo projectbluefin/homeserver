@@ -1,10 +1,10 @@
-# Contributing to Project Bluefin Dashboards
+# Contributing to Project Bluefin Homeserver
 
 Thank you for contributing! This repository follows the [`kubestellar/console-marketplace`](https://github.com/kubestellar/console-marketplace) structure and schema for KubeStellar Console dashboards, card presets, and themes.
 
 ## Quick Start
 
-1. Fork `projectbluefin/dashboards`
+1. Fork `projectbluefin/homeserver`
 2. Add your dashboard, card preset, or theme
 3. Register it in `registry.json`
 4. Run `python3 scripts/validate.py`
@@ -25,7 +25,7 @@ Thank you for contributing! This repository follows the [`kubestellar/console-ma
      "description": "Short 1-2 sentence description.",
      "author": "your-github-username",
      "version": "1.0.0",
-     "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/dashboards/main/dashboards/my-dashboard/dashboard.json",
+     "downloadUrl": "https://raw.githubusercontent.com/projectbluefin/homeserver/main/dashboards/my-dashboard/dashboard.json",
      "tags": ["bluefin-server", "monitoring"],
      "cardCount": 6,
      "type": "dashboard"

@@ -8,6 +8,7 @@
     "detectSmr": true,
     "showNvmeWear": true,
     "allowWipeAndBurnIn": true,
-    "allowAssignHotSpare": true
+    "allowAssignHotSpare": true,
+    "showCliPreview": true
   }
 }

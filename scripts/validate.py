@@ -8,7 +8,7 @@ import re
 import sys
 
 REPO_OWNER = "projectbluefin"
-REPO_NAME = "dashboards"
+REPO_NAME = "homeserver"
 SNAKE_CASE_RE = re.compile(r"^[a-z][a-z0-9_]*$")
 KEBAB_ID_RE = re.compile(r"^[a-z0-9][a-z0-9_-]*$")
 DOWNLOAD_URL_RE = re.compile(

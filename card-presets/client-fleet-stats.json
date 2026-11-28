@@ -1,0 +1,13 @@
+{
+  "format": "kc-card-preset-v1",
+  "card_type": "client_fleet_stats",
+  "title": "Bluefin Workstation Fleet Stats",
+  "config": {
+    "scope": "fleet",
+    "backend": "flightctl",
+    "staleCheckinHours": 72,
+    "showSleepingCount": true,
+    "showResourceSyncStatus": true,
+    "showRecentEventsCount": true
+  }
+}

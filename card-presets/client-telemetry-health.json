@@ -1,0 +1,13 @@
+{
+  "format": "kc-card-preset-v1",
+  "card_type": "client_telemetry_health",
+  "title": "Workstation OpenTelemetry Health",
+  "config": {
+    "scope": "device",
+    "telemetrySource": "otel",
+    "includeFlightctlResourceMonitors": true,
+    "showBatteryHealth": true,
+    "showDiskUsage": true,
+    "showFailedSystemdUnits": true
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "format": "kc-card-preset-v1",
+  "card_type": "client_enrollment_queue",
+  "title": "Workstation Enrollment Queue & Token Generator",
+  "config": {
+    "backend": "flightctl",
+    "enrollCommandTemplate": "ujust enroll https://{serverHost} --token {token}",
+    "showQrCode": true,
+    "showIgnitionSnippet": true,
+    "showCsrQueue": true,
+    "requireTpmAttestation": false,
+    "defaultFleet": "bluefin-stable",
+    "defaultLabels": [
+      "fleet",
+      "variant",
+      "gpu",
+      "ring",
+      "site"
+    ]
+  }
+}

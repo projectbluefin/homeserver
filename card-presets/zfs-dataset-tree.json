@@ -7,6 +7,7 @@
     "showEncryptionBadge": true,
     "showSnapshotsSize": true,
     "showCompressionRatio": true,
-    "gitopsAware": true
+    "gitopsAware": true,
+    "showCliPreview": true
   }
 }

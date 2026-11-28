@@ -1,0 +1,12 @@
+{
+  "format": "kc-card-preset-v1",
+  "card_type": "client_remote_console",
+  "title": "Audited Remote Workstation Console",
+  "config": {
+    "scope": "device",
+    "backend": "flightctl",
+    "transport": "reverse-mtls",
+    "auditIdentityProvider": "keycloak",
+    "requireSessionReason": true
+  }
+}

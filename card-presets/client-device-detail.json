@@ -1,0 +1,20 @@
+{
+  "format": "kc-card-preset-v1",
+  "card_type": "client_device_detail",
+  "title": "Workstation Identity, bootc & Lifecycle",
+  "config": {
+    "scope": "device",
+    "backend": "flightctl",
+    "showTpmAttestation": true,
+    "showCertRotationStatus": true,
+    "showBootcDeployments": true,
+    "showUpdatePolicy": true,
+    "showEventsTimeline": true,
+    "allowResume": true,
+    "decommissionTargets": [
+      "Terminal",
+      "FactoryReset"
+    ],
+    "requireTypedConfirmOnDecommission": true
+  }
+}

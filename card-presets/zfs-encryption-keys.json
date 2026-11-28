@@ -13,6 +13,7 @@
       "raw-keyfile"
     ],
     "allowKeyRotation": true,
-    "showEncryptionRoots": true
+    "showEncryptionRoots": true,
+    "gitopsAware": true
   }
 }

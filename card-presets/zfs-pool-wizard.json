@@ -10,6 +10,13 @@
     ],
     "defaultMode": "guided",
     "showCliPreview": true,
-    "gitopsAware": true
+    "gitopsAware": true,
+    "guardrails": {
+      "blockMixedRedundancy": true,
+      "warnSmrDrives": true,
+      "warnUsbDrives": true,
+      "requireMirroredSpecialVdev": true,
+      "defaultAshift": 12
+    }
   }
 }

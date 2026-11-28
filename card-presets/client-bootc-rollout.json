@@ -1,0 +1,29 @@
+{
+  "format": "kc-card-preset-v1",
+  "card_type": "client_bootc_rollout",
+  "title": "bootc Fleet Rollout & Canary Rings",
+  "config": {
+    "backend": "flightctl",
+    "strategy": "BatchSequence",
+    "rings": [
+      "canary",
+      "stable"
+    ],
+    "canaryPct": 10,
+    "successThresholdPct": 95,
+    "disruptionBudget": {
+      "groupBy": [
+        "site",
+        "fleet"
+      ],
+      "minAvailable": 1,
+      "maxUnavailable": "10%"
+    },
+    "deltaGeneration": true,
+    "requireGreenbootHealthy": true,
+    "showTemplateVersions": true,
+    "showResourceSyncStatus": true,
+    "gitopsAware": true,
+    "allowPauseRollback": true
+  }
+}

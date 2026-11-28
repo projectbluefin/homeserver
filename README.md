@@ -1,4 +1,6 @@
-# Project Bluefin KubeStellar Dashboards
+# Project Bluefin Homeserver
+
+Homeserver Configuration and Tools designed to run on K8s/Bluefin Server.
 
 Curated [KubeStellar Console](https://github.com/kubestellar/console) dashboards for [Bluefin Server](https://github.com/projectbluefin/server).
 
@@ -7,7 +9,7 @@ All content is **config-only** — dashboards are `kc-dashboard-v1` JSON files d
 ## Repository Structure
 
 ```text
-dashboards/
+homeserver/
 ├── registry.json                      # Main registry (items + presets arrays)
 ├── dashboards/                        # Full dashboard exports (kc-dashboard-v1)
 │   ├── bluefin-server-overview/
@@ -16,9 +18,28 @@ dashboards/
 │   │   └── dashboard.json
 │   ├── bluefin-security-posture/
 │   │   └── dashboard.json
-│   └── bluefin-fleet-observability/
+│   ├── bluefin-fleet-observability/
+│   │   └── dashboard.json
+│   ├── bluefin-zfs-storage/
+│   │   └── dashboard.json
+│   ├── bluefin-zfs-pools/
+│   │   └── dashboard.json
+│   ├── bluefin-zfs-disks/
+│   │   └── dashboard.json
+│   ├── bluefin-zfs-datasets/
+│   │   └── dashboard.json
+│   ├── bluefin-zfs-protection/
+│   │   └── dashboard.json
+│   ├── bluefin-zfs-analytics/
+│   │   └── dashboard.json
+│   ├── bluefin-client-fleet/
+│   │   └── dashboard.json
+│   └── bluefin-client-device/
 │       └── dashboard.json
 ├── card-presets/                      # Individual card presets (kc-card-preset-v1)
+├── docs/                              # Architecture & contract specs
+│   ├── zfs-dashboard-spec.md
+│   └── client-fleet-spec.md
 ├── themes/                            # Custom console themes
 ├── scripts/
 │   └── validate.py                    # Static schema, grid, and registry validator
@@ -43,15 +64,19 @@ dashboards/
 | `bluefin-zfs-datasets` | Bluefin ZFS Datasets, Encryption & CSI | Dataset/zvol tree, property inheritance editor, native encryption (TPM2/Tang-Clevis/Vault/K8s Secret), space treemap, and CSI StorageClasses. | 5 |
 | `bluefin-zfs-protection` | Bluefin ZFS Snapshots & Replication | Declarative CRD snapshot policies, CSI quiescing, Time-Machine file browser & diff, safe rollback, and cross-cluster raw-encrypted replication. | 4 |
 | `bluefin-zfs-analytics` | Bluefin ZFS Analytics & System | ARC/L2ARC telemetry, per-vdev IOPS & latency heatmaps, TXG/ZIL commit analytics, safe FIO benchmarker, and Bluefin `openzfs` sysext audit. | 5 |
+| `bluefin-client-fleet` | Bluefin Workstation Fleet | Enroll and manage Bluefin `bootc` workstations from Bluefin Server using Flight Control, Argo CD, cert-manager, Trivy, and OpenTelemetry. | 8 |
+| `bluefin-client-device` | Bluefin Workstation Detail & Remote Management | Device-scoped Bluefin workstation inspection, `bootc` deployment history, declarative configs/apps, audited reverse-mTLS console, and OpenTelemetry health. | 5 |
 
 26 reusable ZFS card presets (`kc-card-preset-v1`) are also published under `card-presets/`. See [docs/zfs-dashboard-spec.md](docs/zfs-dashboard-spec.md) for the full CRD, CSI-agnostic, SSE, GitOps, and MCP contract.
+
+8 reusable client-fleet card presets (`kc-card-preset-v1`) are published under `card-presets/client-*.json`. See [docs/client-fleet-spec.md](docs/client-fleet-spec.md) for the KubeStellar boundary, CNCF + `flightctl` architecture, thin Console proxy/SSE endpoints, and MCP tools.
 
 ## Using with KubeStellar Console
 
 1. Open KubeStellar Console on your Bluefin Server cluster.
 2. Import any `dashboards/<id>/dashboard.json` directly via **Import Dashboard**, or point your console marketplace registry URL at:
    ```
-   https://raw.githubusercontent.com/projectbluefin/dashboards/main/registry.json
+   https://raw.githubusercontent.com/projectbluefin/homeserver/main/registry.json
    ```
 
 ## Validation

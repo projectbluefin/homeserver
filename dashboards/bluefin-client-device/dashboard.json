@@ -1,0 +1,71 @@
+{
+  "format": "kc-dashboard-v1",
+  "name": "Bluefin Workstation Detail & Remote Management",
+  "description": "Device-scoped Bluefin workstation inspection, bootc deployment history, declarative config profiles, audited reverse-mTLS console, and OpenTelemetry health.",
+  "exported_at": "2026-11-28T00:00:00Z",
+  "layout": {
+    "columns": 12
+  },
+  "cards": [
+    {
+      "card_type": "client_device_detail",
+      "config": {
+        "scope": "device",
+        "backend": "flightctl",
+        "showTpmAttestation": true,
+        "showCertRotationStatus": true,
+        "showBootcDeployments": true,
+        "showUpdatePolicy": true,
+        "showEventsTimeline": true,
+        "allowResume": true,
+        "decommissionTargets": ["Terminal", "FactoryReset"],
+        "requireTypedConfirmOnDecommission": true
+      },
+      "position": { "x": 0, "y": 0, "w": 6, "h": 4 }
+    },
+    {
+      "card_type": "client_config_profiles",
+      "config": {
+        "scope": "device",
+        "backend": "flightctl",
+        "sources": ["git", "inline", "http", "k8s-secret", "flatpak", "brewfile"],
+        "showRenderedConfig": true,
+        "showSystemdUnits": true,
+        "showLifecycleHooks": true,
+        "gitopsAware": true,
+        "showDriftDiff": true
+      },
+      "position": { "x": 6, "y": 0, "w": 6, "h": 4 }
+    },
+    {
+      "card_type": "client_remote_console",
+      "config": {
+        "scope": "device",
+        "backend": "flightctl",
+        "transport": "reverse-mtls",
+        "auditIdentityProvider": "keycloak",
+        "requireSessionReason": true
+      },
+      "position": { "x": 0, "y": 4, "w": 12, "h": 5 }
+    },
+    {
+      "card_type": "client_telemetry_health",
+      "config": {
+        "scope": "device",
+        "telemetrySource": "otel",
+        "includeFlightctlResourceMonitors": true,
+        "showBatteryHealth": true,
+        "showDiskUsage": true,
+        "showFailedSystemdUnits": true
+      },
+      "position": { "x": 0, "y": 9, "w": 6, "h": 4 }
+    },
+    {
+      "card_type": "otel_status",
+      "config": {
+        "pipeline": "bluefin-clients"
+      },
+      "position": { "x": 6, "y": 9, "w": 6, "h": 4 }
+    }
+  ]
+}

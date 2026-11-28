@@ -1,0 +1,20 @@
+{
+  "format": "kc-card-preset-v1",
+  "card_type": "client_device_inventory",
+  "title": "Enrolled Bluefin Workstations",
+  "config": {
+    "backend": "flightctl",
+    "drilldownDashboard": "bluefin-client-device",
+    "showBootcDigests": true,
+    "showTemplateVersion": true,
+    "showSleepingState": true,
+    "showResourceAlerts": true,
+    "groupByLabels": [
+      "fleet",
+      "variant",
+      "gpu",
+      "ring",
+      "site"
+    ]
+  }
+}

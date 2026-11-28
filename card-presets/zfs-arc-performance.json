@@ -4,9 +4,10 @@
   "title": "ZFS ARC & L2ARC Performance",
   "config": {
     "scope": "node",
-    "window": "1h",
+    "window": "6h",
     "showL2arc": true,
     "showMfuMruSplit": true,
-    "showGhostHits": true
+    "showGhostHits": true,
+    "showPrefetchEfficiency": true
   }
 }

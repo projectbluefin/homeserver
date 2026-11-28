@@ -5,6 +5,12 @@
   "config": {
     "scope": "node",
     "csiDriver": "auto",
+    "supportedDrivers": [
+      "zfs.csi.openebs.io",
+      "org.democratic-csi.zfs-local-dataset",
+      "org.democratic-csi.zfs-local-zvol",
+      "host-zfs"
+    ],
     "showPvcBindings": true,
     "showVolumeSnapshotClasses": true,
     "gitopsAware": true

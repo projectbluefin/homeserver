@@ -1,0 +1,100 @@
+{
+  "format": "kc-dashboard-v1",
+  "name": "Bluefin Workstation Fleet",
+  "description": "Enroll and manage Bluefin bootc workstations from Bluefin Server using Flight Control, Argo CD, cert-manager, Trivy, and OpenTelemetry.",
+  "exported_at": "2026-11-28T00:00:00Z",
+  "layout": {
+    "columns": 12
+  },
+  "cards": [
+    {
+      "card_type": "client_fleet_stats",
+      "config": {
+        "scope": "fleet",
+        "backend": "flightctl",
+        "staleCheckinHours": 72,
+        "showSleepingCount": true,
+        "showResourceSyncStatus": true,
+        "showRecentEventsCount": true
+      },
+      "position": { "x": 0, "y": 0, "w": 12, "h": 2 }
+    },
+    {
+      "card_type": "client_enrollment_queue",
+      "config": {
+        "backend": "flightctl",
+        "enrollCommandTemplate": "ujust enroll https://{serverHost} --token {token}",
+        "showQrCode": true,
+        "showIgnitionSnippet": true,
+        "showCsrQueue": true,
+        "requireTpmAttestation": false,
+        "defaultFleet": "bluefin-stable",
+        "defaultLabels": ["fleet", "variant", "gpu", "ring", "site"]
+      },
+      "position": { "x": 0, "y": 2, "w": 6, "h": 5 }
+    },
+    {
+      "card_type": "client_bootc_rollout",
+      "config": {
+        "backend": "flightctl",
+        "strategy": "BatchSequence",
+        "rings": ["canary", "stable"],
+        "canaryPct": 10,
+        "successThresholdPct": 95,
+        "disruptionBudget": {
+          "groupBy": ["site", "fleet"],
+          "minAvailable": 1,
+          "maxUnavailable": "10%"
+        },
+        "deltaGeneration": true,
+        "requireGreenbootHealthy": true,
+        "showTemplateVersions": true,
+        "showResourceSyncStatus": true,
+        "gitopsAware": true,
+        "allowPauseRollback": true
+      },
+      "position": { "x": 6, "y": 2, "w": 6, "h": 5 }
+    },
+    {
+      "card_type": "client_device_inventory",
+      "config": {
+        "backend": "flightctl",
+        "drilldownDashboard": "bluefin-client-device",
+        "showBootcDigests": true,
+        "showTemplateVersion": true,
+        "showSleepingState": true,
+        "showResourceAlerts": true,
+        "groupByLabels": ["fleet", "variant", "gpu", "ring", "site"]
+      },
+      "position": { "x": 0, "y": 7, "w": 12, "h": 5 }
+    },
+    {
+      "card_type": "argocd_applications",
+      "config": {
+        "labelSelector": "bluefin.io/component=client-fleet"
+      },
+      "position": { "x": 0, "y": 12, "w": 6, "h": 4 }
+    },
+    {
+      "card_type": "trivy_scan",
+      "config": {
+        "scope": "bootc-images"
+      },
+      "position": { "x": 6, "y": 12, "w": 6, "h": 4 }
+    },
+    {
+      "card_type": "cert_manager",
+      "config": {
+        "namespace": "flightctl"
+      },
+      "position": { "x": 0, "y": 16, "w": 6, "h": 4 }
+    },
+    {
+      "card_type": "active_alerts",
+      "config": {
+        "source": "bluefin-clients"
+      },
+      "position": { "x": 6, "y": 16, "w": 6, "h": 4 }
+    }
+  ]
+}
